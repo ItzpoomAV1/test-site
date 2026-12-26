@@ -6,6 +6,7 @@ import viteLogo from "/vite.svg";
 import cloudflareLogo from "./assets/Cloudflare_Logo.svg";
 import honoLogo from "./assets/hono.svg";
 import "./App.css";
+import Header from "./components/Header"
 
 function App() {
 	const [count, setCount] = useState(0);
@@ -13,6 +14,7 @@ function App() {
 
 	return (
 		<>
+			<Header />
 			<div>
 				<a href="https://vite.dev" target="_blank">
 					<img src={viteLogo} className="logo" alt="Vite logo" />
